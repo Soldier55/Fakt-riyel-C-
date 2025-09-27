@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    unsigned long long faktoriyel = 1;
+
+    cout << "Bir pozitif tamsayi girin: ";
+    cin >> n;
+
+    if (n < 0) {
+        cout << "Negatif sayilarin faktoriyeli tanimsizdir." << endl;
+    } else {
+        for (int i = 1; i <= n; ++i) {
+            faktoriyel *= i;
+        }
+        cout << n << "! = " << faktoriyel << endl;
+    }
+
+    return 0;
+}
